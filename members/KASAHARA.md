@@ -1,0 +1,1 @@
+機械学習の分散学習であるFederated Learningを研究しています.a
